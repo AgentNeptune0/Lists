@@ -15,7 +15,7 @@ matrix = [
 ]
 
 print(matrix)
-#Printing the first row from matrix
+#Printing the first and third rows from matrix
 print(matrix[0])
 print(matrix[2])
 
@@ -26,7 +26,7 @@ print(matrix[1][2])
 print(len(matrix))
 
 #Number of columns in a list
-print(len(matrix[2])) 
+print(len(matrix[1])) 
 
 #Adding a new item to a 2D list
 matrix.append([43,47,53,59])
@@ -43,5 +43,10 @@ list_2D = []
 row = int(input("How many rows do you want?"))
 columns = int(input("How many columns do you want?"))
 for i in range(row):
+    temp=[]
     for j in range(columns):
-        num1 = int(input(f"Enter number for row {i} and column {j}"))
+        num1 = int(input(f"Enter data for row {i} and column {j}"))
+        temp.append(num1)
+    print(temp)
+    list_2D.append(temp)    
+print(list_2D)
